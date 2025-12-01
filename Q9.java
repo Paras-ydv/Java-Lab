@@ -1,3 +1,5 @@
+// Create an enum with methods and variables (e.g., days of week, states). Demonstrate autoboxing/unboxing with wrapper classes.
+
 enum Day {
     MONDAY("Start"), FRIDAY("Fun"), SUNDAY("Rest");
 

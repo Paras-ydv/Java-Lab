@@ -1,6 +1,7 @@
+// ⁠Create threads using ⁠ Thread ⁠ class and ⁠ Runnable ⁠ interface. Demonstrate thread priorities and ⁠ join() ⁠ method. Use synchronization for shared resources.
+
 class Counter {
     int count = 0;
-
     synchronized void increment() {
         count++;
     }

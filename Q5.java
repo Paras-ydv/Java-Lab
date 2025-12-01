@@ -1,3 +1,5 @@
+// Create a user-defined package with multiple classes. Import and use classes from the package in another program.
+
 import mypack.Message;
 
 public class Q5 {

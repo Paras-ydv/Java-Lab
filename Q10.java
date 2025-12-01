@@ -1,3 +1,5 @@
+// Use ⁠ ArrayList ⁠ and ⁠ HashMap ⁠ to store and retrieve objects. Implement sorting with⁠ Comparator ⁠ and ⁠ Comparable ⁠. Traverse collections using ⁠ Iterator ⁠ and enhanced for loop.
+
 import java.util.*;
 
 class Student implements Comparable<Student> {

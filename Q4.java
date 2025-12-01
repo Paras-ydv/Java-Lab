@@ -1,3 +1,5 @@
+// Create an abstract class with abstract and concrete methods. Implement interfaces with default and static methods. Show polymorphism via interface reference variables.
+
 abstract class Animal {
     abstract void sound();
     void sleep() { System.out.println("Animal Sleeping"); }
